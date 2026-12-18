@@ -11,6 +11,4 @@ The cards are referenced by their xws value, collected from the https://github.c
 - Legacy card images with legacy errata;
 - **standard** + **wildspace** + **epic** gamemodes ("extended" renamed to "standard" and "hyperspace" renamed to "wildspace")
 
-Starting with `dec2026`, an upgrade's `slots` lists the slots it occupies. The optional `grants` array lists slot changes from the first side of the card. A positive `amount` adds slots and a negative amount removes them. Each grant's `restrictions` applies only to that grant. For example, Peli's Masterpiece adds one Crew slot that can only hold The Child (`restrictions[0].upgrades = ["thechild"]`).
-
 To generate new revision of points you can use `createLightweightPoints.py` python scipt, running it in from same direcory with xwing-data2-legacy repository.

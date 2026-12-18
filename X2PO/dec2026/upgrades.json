@@ -1389,18 +1389,6 @@
         ],
         "slots": [
             "Configuration"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Torpedo",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Missile",
-                "amount": 1
-            }
         ]
     },
     "pivotwing": {
@@ -1481,13 +1469,6 @@
         ],
         "slots": [
             "Configuration"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Cannon",
-                "amount": 1
-            }
         ]
     },
     "grapplingstruts": {
@@ -1607,23 +1588,6 @@
         ],
         "slots": [
             "Configuration"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "cannon",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "turret",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "missile",
-                "amount": 1
-            }
         ]
     },
     "stabilizedsfoils": {
@@ -4176,13 +4140,6 @@
         "slots": [
             "Crew",
             "Crew"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Illicit",
-                "amount": 1
-            }
         ]
     },
     "clanwrencommandos": {
@@ -6725,18 +6682,6 @@
         ],
         "slots": [
             "Modification"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 2
-            },
-            {
-                "type": "slot",
-                "value": "Device",
-                "amount": -1
-            }
         ]
     },
     "beskarreinforcedplating": {
@@ -8347,13 +8292,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Device",
-                "amount": 1
-            }
         ]
     },
     "blackone": {
@@ -8454,23 +8392,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Sensor",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Astromech",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": -1
-            }
         ]
     },
     "houndstooth": {
@@ -8571,13 +8492,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Gunner",
-                "amount": 1
-            }
         ]
     },
     "millenniumfalcon": {
@@ -8628,13 +8542,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Cannon",
-                "amount": 1
-            }
         ]
     },
     "moldycrow": {
@@ -8763,18 +8670,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": -1
-            },
-            {
-                "type": "slot",
-                "value": "Astromech",
-                "amount": 1
-            }
         ]
     },
     "st321": {
@@ -8850,13 +8745,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Torpedo",
-                "amount": 1
-            }
         ]
     },
     "virago": {
@@ -8877,13 +8765,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Modification",
-                "amount": 1
-            }
         ]
     },
     "reysmillenniumfalcon": {
@@ -8984,13 +8865,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Gunner",
-                "amount": 1
-            }
         ]
     },
     "bloodcrow": {
@@ -9016,13 +8890,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Gunner",
-                "amount": 1
-            }
         ]
     },
     "brighthope": {
@@ -9073,18 +8940,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Illicit",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 1
-            }
         ]
     },
     "corvus": {
@@ -9135,18 +8990,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Team",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Cargo",
-                "amount": 1
-            }
         ]
     },
     "impetuous": {
@@ -9172,13 +9015,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 1
-            }
         ]
     },
     "insatiableworrt": {
@@ -9204,13 +9040,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Cargo",
-                "amount": 1
-            }
         ]
     },
     "instigator": {
@@ -9236,13 +9065,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Team",
-                "amount": 1
-            }
         ]
     },
     "jainaslight": {
@@ -9368,23 +9190,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Turret",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Team",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Cargo",
-                "amount": 1
-            }
         ]
     },
     "quantumstorm": {
@@ -9410,18 +9215,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Team",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Cargo",
-                "amount": 1
-            }
         ]
     },
     "requiem": {
@@ -9472,13 +9265,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Sensor",
-                "amount": 1
-            }
         ]
     },
     "tantiveiv": {
@@ -9504,13 +9290,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 2
-            }
         ]
     },
     "thunderstrike": {
@@ -9536,13 +9315,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Gunner",
-                "amount": 1
-            }
         ]
     },
     "vector": {
@@ -9568,18 +9340,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Cargo",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 1
-            }
         ]
     },
     "slavei-swz82": {
@@ -9606,13 +9366,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Gunner",
-                "amount": 1
-            }
         ]
     },
     "b6bladewingprototype": {
@@ -9638,13 +9391,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Gunner",
-                "amount": 1
-            }
         ]
     },
     "nautolansrevenge": {
@@ -9767,13 +9513,6 @@
         "slots": [
             "Title",
             "Modification"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 1
-            }
         ]
     },
     "gauntlet": {
@@ -9801,13 +9540,6 @@
         "slots": [
             "Title",
             "Modification"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": -1
-            }
         ]
     },
     "razorcrest": {
@@ -9848,18 +9580,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 1
-            },
-            {
-                "type": "slot",
-                "value": "Device",
-                "amount": 1
-            }
         ]
     },
     "pelismasterpiece": {
@@ -9880,20 +9600,6 @@
         ],
         "slots": [
             "Title"
-        ],
-        "grants": [
-            {
-                "type": "slot",
-                "value": "Crew",
-                "amount": 1,
-                "restrictions": [
-                    {
-                        "upgrades": [
-                            "thechild"
-                        ]
-                    }
-                ]
-            }
         ]
     },
     "homingtorpedoes": {
