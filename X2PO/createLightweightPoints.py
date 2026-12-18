@@ -67,7 +67,7 @@ def buildUpgradeDatabase(path: Path):
                 and "cost" in upgrade
             ):
                 print(f"Upgrade: {upgrade['name']}")
-                restrictions = upgrade.get("restrictions", [])
+                side = upgrade["sides"][0]
 
                 db[upgrade["xws"]] = {
                     "name": upgrade["name"],
@@ -76,9 +76,15 @@ def buildUpgradeDatabase(path: Path):
                     "standard": upgrade["standard"],
                     "wildspace": upgrade["wildspace"],
                     "epic": upgrade["epic"],
-                    "restrictions": restrictions,
-                    "slots": upgrade["sides"][0]["slots"],
+                    "restrictions": upgrade.get("restrictions", []),
+                    "slots": side["slots"],
                 }
+                slot_grants = [
+                    grant for grant in side.get("grants", [])
+                    if grant["type"] == "slot"
+                ]
+                if slot_grants:
+                    db[upgrade["xws"]]["grants"] = slot_grants
 
     return db
 
