@@ -1,0 +1,16 @@
+{
+    "effective_date": "2026-12-18",
+    "format": "December 2026 update",
+    "author": "X2PO",
+    "subject": "Customized N-1 Starfighter (xwing-data2-legacy 3.13.0)",
+    "files": {
+        "rebelalliance": "X2PO/dec2026/rebelalliance.json",
+        "galacticempire": "X2PO/dec2026/galacticempire.json",
+        "scumandvillainy": "X2PO/dec2026/scumandvillainy.json",
+        "resistance": "X2PO/dec2026/resistance.json",
+        "firstorder": "X2PO/dec2026/firstorder.json",
+        "galacticrepublic": "X2PO/dec2026/galacticrepublic.json",
+        "separatistalliance": "X2PO/dec2026/separatistalliance.json",
+        "upgrades": "X2PO/dec2026/upgrades.json"
+    }
+}
