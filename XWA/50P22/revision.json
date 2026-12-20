@@ -1,0 +1,16 @@
+{
+    "effective_date": "December 20, 2026",
+    "format": "50P2.2_20261220",
+    "author": "The X-Wing Alliance",
+    "subject": "The X-Wing Alliance community point update for X-Wing the miniatures game",
+    "files": {
+        "rebelalliance": "XWA/50P22/rebelalliance.json", 
+        "galacticempire": "XWA/50P22/galacticempire.json", 
+        "scumandvillainy": "XWA/50P22/scumandvillainy.json",
+        "resistance": "XWA/50P22/resistance.json", 
+        "firstorder": "XWA/50P22/firstorder.json",
+        "galacticrepublic": "XWA/50P22/galacticrepublic.json",
+        "separatistalliance": "XWA/50P22/separatistalliance.json",
+        "upgrades": "XWA/50P22/upgrades.json"
+    }
+}
